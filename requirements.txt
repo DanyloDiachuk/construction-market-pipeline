@@ -1,0 +1,7 @@
+sqlalchemy>=2.0
+psycopg[binary]>=3.0
+python-dotenv>=1.0
+requests>=2.30
+pandas>=2.3.3
+yfinance>=1.5.1
+schedule>=1.2.2

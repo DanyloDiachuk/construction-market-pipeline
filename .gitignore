@@ -1,0 +1,5 @@
+__pycache__/
+.env
+pipeline.log
+*.рус
+.venv/
