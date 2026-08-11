@@ -48,9 +48,9 @@ This pipeline one time per month extract and merge data from public APIs:
 construction-market-pipeline
 │
 ├── images/
-│   ├── european_union_housing_market.png
-│   ├── us_construction_market.png
-│   └── weather_construction_seasonality.png
+│   ├── european_union_housing_market.jpg
+│   ├── us_construction_market.jpg
+│   └── weather_construction_seasonality.jpg
 │
 ├── sql/
 │   └── create_tables.sql
@@ -110,14 +110,14 @@ There are 5 tables in staging layer in this pipeline: stg_eurostat_hpi, stg_euro
 
 ### European Union Housing Market
 
-![European Union Housing Market Dashboard](images/european_union_housing_market.png)
+![European Union Housing Market Dashboard](images/european_union_housing_market.jpg)
 
 ### US Construction Market
 
-![US Construction Market Dashboard](images/us_construction_market.png)
+![US Construction Market Dashboard](images/us_construction_market.jpg)
 
 ### Weather & Construction Seasonality
 
-![Weather & Construction Seasonality Dashboard](images/weather_construction_seasonality.png)
+![Weather & Construction Seasonality Dashboard](images/weather_construction_seasonality.jpg)
 
 Note: the chart above shows a correlation between temperature and permit issuance, not a direct causal relationship — permits are typically granted before construction physically begins, so this visualization reflects an indirect seasonal pattern rather than real-time construction activity.
