@@ -110,14 +110,14 @@ There are 5 tables in staging layer in this pipeline: stg_eurostat_hpi, stg_euro
 
 ### European Union Housing Market
 
-![European Union Housing Market Dashboard](images/european_union_housing_market.jpg)
+![European Union Housing Market Dashboard](images/european_union_housing_market.JPG)
 
 ### US Construction Market
 
-![US Construction Market Dashboard](images/us_construction_market.jpg)
+![US Construction Market Dashboard](images/us_construction_market.JPG)
 
 ### Weather & Construction Seasonality
 
-![Weather & Construction Seasonality Dashboard](images/weather_construction_seasonality.jpg)
+![Weather & Construction Seasonality Dashboard](images/weather_construction_seasonality.JPG)
 
 Note: the chart above shows a correlation between temperature and permit issuance, not a direct causal relationship — permits are typically granted before construction physically begins, so this visualization reflects an indirect seasonal pattern rather than real-time construction activity.
