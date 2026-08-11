@@ -48,9 +48,9 @@ This pipeline one time per month extract and merge data from public APIs:
 construction-market-pipeline
 │
 ├── images/
-│   ├── european_union_housing_market.jpg
-│   ├── us_construction_market.jpg
-│   └── weather_construction_seasonality.jpg
+│   ├── european_union_housing_market.JPG
+│   ├── us_construction_market.JPG
+│   └── weather_construction_seasonality.JPG
 │
 ├── sql/
 │   └── create_tables.sql
